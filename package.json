@@ -10,22 +10,22 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@carbon/icons-react": "^11.83.0",
-    "@carbon/react": "^1.111.1",
-    "@fontsource/ibm-plex-mono": "^5.2.6",
-    "@fontsource/ibm-plex-sans": "^5.2.6",
+    "@carbon/icons-react": "^11.93.0",
+    "@carbon/react": "^1.122.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
     "github-slugger": "^2.0.0",
     "mdast-util-to-string": "^4.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^7.9.6",
+    "react-router-dom": "^7.18.7",
     "remark-parse": "^11.0.0",
     "unified": "^11.0.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.7.0",
-    "sass": "^1.94.1",
+    "sass": "^1.109.0",
     "vite": "^6.4.1"
   }
 }
